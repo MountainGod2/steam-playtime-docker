@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.4.60 (2026-12-25)
+
+### Bug Fixes
+
+- **deps**: Update dependency pydantic-settings to v2.16.4
+  ([#344](https://github.com/MountainGod2/steam-playtime-docker/pull/344),
+  [`1899832`](https://github.com/MountainGod2/steam-playtime-docker/commit/18998328f257707a797a0e909e9af59a0f35c108))
+
+
 ## v1.4.59 (2026-11-27)
 
 ### Bug Fixes

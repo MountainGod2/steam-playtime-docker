@@ -1708,7 +1708,7 @@ wheels = [
 
 [[package]]
 name = "steam-playtime-docker"
-version = "1.4.59"
+version = "1.4.60"
 source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },
