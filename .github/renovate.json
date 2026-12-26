@@ -1,62 +1,40 @@
 {
-  "extends": [
-    "config:best-practices"
-  ],
-  "platformAutomerge": true,
-  "internalChecksFilter": "strict",
-  "dependencyDashboard": {
-    "enabled": true
-  },
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:best-practices"],
+  "automergeStrategy": "squash",
   "packageRules": [
     {
-      "description": "Automerge minor and patch updates, minimum release age 8 days",
-      "matchUpdateTypes": [
-        "minor",
-        "patch"
-      ],
+      "description": "Automerge minor and patch after 8 days",
+      "matchUpdateTypes": ["minor", "patch"],
       "automerge": true,
-      "automergeType": "pr",
-      "automergeStrategy": "squash",
       "minimumReleaseAge": "8 days"
     },
     {
-      "description": "Automerge digest updates, minimum release age 1 day",
-      "matchUpdateTypes": [
-        "digest"
-      ],
-      "automerge": true,
-      "automergeType": "pr",
-      "automergeStrategy": "squash",
-      "minimumReleaseAge": "1 day"
-    },
-    {
-      "description": "Automerge devDependencies minor and patch, minimum release age 3 days",
-      "matchDepTypes": [
-        "devDependencies"
-      ],
-      "matchUpdateTypes": [
-        "minor",
-        "patch"
-      ],
+      "description": "Automerge digests after 3 days",
+      "matchUpdateTypes": ["digest"],
       "automerge": true,
       "minimumReleaseAge": "3 days"
     },
     {
-      "description": "Require dashboard approval for major updates, assign for review",
-      "matchUpdateTypes": [
-        "major"
-      ],
+      "description": "Dev dependencies can move faster",
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "minimumReleaseAge": "3 days"
+    },
+    {
+      "description": "Review 0.x minor updates manually",
+      "matchCurrentVersion": "/^v?0\\./",
+      "matchUpdateTypes": ["minor"],
+      "automerge": false,
+      "assignees": ["MountainGod2"]
+    },
+    {
+      "description": "Majors need dashboard approval",
+      "matchUpdateTypes": ["major"],
       "dependencyDashboardApproval": true,
-      "assignees": [
-        "MountainGod2"
-      ]
+      "assignees": ["MountainGod2"]
     }
   ],
-  "lockFileMaintenance": {
-    "enabled": true,
-    "automerge": true
-  },
-  "pre-commit": {
-    "enabled": true
-  }
+  "lockFileMaintenance": { "automerge": true },
+  "pre-commit": { "enabled": true }
 }
