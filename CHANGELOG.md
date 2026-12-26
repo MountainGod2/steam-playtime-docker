@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.4.61 (2026-12-26)
+
+### Bug Fixes
+
+- **deps**: Update dependency uvicorn to v0.58.0
+  ([#348](https://github.com/MountainGod2/steam-playtime-docker/pull/348),
+  [`668abb1`](https://github.com/MountainGod2/steam-playtime-docker/commit/668abb10128af73f877572fa857d100ba3da68a1))
+
+
 ## v1.4.60 (2026-12-25)
 
 ### Bug Fixes
