@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.4.62 (2026-12-26)
+
+### Bug Fixes
+
+- **deps**: Update dependency fastapi to v0.168.3
+  ([#347](https://github.com/MountainGod2/steam-playtime-docker/pull/347),
+  [`1a41890`](https://github.com/MountainGod2/steam-playtime-docker/commit/1a41890a6330480a40e4ac951b1dc6c77934d612))
+
+
 ## v1.4.61 (2026-12-26)
 
 ### Bug Fixes
